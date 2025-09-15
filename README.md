@@ -2,7 +2,7 @@
 **Curriculum Multi-Task Self-Supervision Improves Lightweight Architectures for Onboard Satellite Hyperspectral Image Segmentation**
 
 ---
-
+![Overview of CMTSSL](assets/main_figure.png)
 ## Installation
 
 First, install **PyTorch** with the appropriate CUDA build. For example, for **PyTorch 2.6.0 + CUDA 12.6**:
