@@ -1,8 +1,31 @@
-# CMTSSL
-**Curriculum Multi-Task Self-Supervision Improves Lightweight Architectures for Onboard Satellite Hyperspectral Image Segmentation**
+# Curriculum Multi-Task Self-Supervision Improves Lightweight Architectures for Onboard Satellite Hyperspectral Image Segmentation - ICRA 2026
+
+![Overview of CMTSSL](assets/main_figure.png)
+---
+## Abstract
+
+In this repo, we implement a novel curriculum multi-task self-supervised learning (CMTSSL) framework designed for lightweight architectures for HSI analysis. CMTSSL integrates masked image modeling with decoupled spatial and spectral jigsaw puzzle solving, guided by a curriculum learning strategy that progressively increases data difficulty during self-supervision. This enables the encoder to jointly capture fine-grained spectral continuity, spatial structure, and global semantic features. Unlike prior dual-task SSL methods, CMTSSL simultaneously addresses spatial and spectral reasoning within a unified and computationally efficient design, being particularly suitable for training lightweight models for onboard satellite deployment. We validate our approach on four public benchmark datasets, demonstrating consistent gains in downstream segmentation tasks, using architectures that are over 16,000× lighter than some state-of-the-art models. These results highlight the potential of CMTSSL in generalizable representation learning with lightweight architectures for real-world HSI applications.
 
 ---
-![Overview of CMTSSL](assets/main_figure.png)
+## Citation
+
+If you use this code in your research, please cite the corresponding paper:
+
+Hugo Carlesso, Josiane Mothe, and Radu Tudor Ionescu. "Curriculum multi-task self-supervision improves lightweight architectures for onboard satellite hyperspectral image segmentation." In IEEE International Conference on Robotics and Automation (ICRA), pp. 2180-2187. IEEE, 2026.
+
+```
+@inproceedings{carlesso2026curriculum,
+  title={Curriculum multi-task self-supervision improves lightweight architectures for onboard satellite hyperspectral image segmentation},
+  author={Carlesso, Hugo and Mothe, Josiane and Ionescu, Radu Tudor},
+  booktitle={IEEE International Conference on Robotics and Automation (ICRA)},
+  pages={2180--2187},
+  year={2026},
+  organization={IEEE}
+}
+```
+
+---
+
 ## Installation
 
 First, install **PyTorch** with the appropriate CUDA build. For example, for **PyTorch 2.6.0 + CUDA 12.6**:
@@ -222,11 +245,3 @@ To train from scratch or finetune a pretrained model:
 ```bash
 python src/training.py
 ```
-
----
-
-## Citation
-
-If you use this repository, please cite:
-
-> **Curriculum Multi-Task Self-Supervision Improves Lightweight Architectures for Onboard Satellite Hyperspectral Image Segmentation** (CMTSSL)  
